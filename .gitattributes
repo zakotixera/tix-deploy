@@ -1,0 +1,16 @@
+# Enforce Unix LF line endings across all manifests, IaC, and scripts on every OS.
+* text=auto eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.tf text eol=lf
+*.tfvars text eol=lf
+*.hcl text eol=lf
+*.tpl text eol=lf
+*.gotmpl text eol=lf
+*.conf text eol=lf
+*.toml text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+Dockerfile* text eol=lf
+justfile text eol=lf
